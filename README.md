@@ -14,7 +14,7 @@ Plugin do QGIS com painel de chat: você pede em português, o agente chama ferr
 - Gráfico do perfil aparece direto no chat. Tela ⚙ nova com pastas de dados e pasta de saídas.
 
 ## Instalar e configurar
-QGIS → Complementos → Instalar a partir de ZIP → `qgis_agent_v0_4.zip`.
+Baixe o `qgis_agent_v0_4.zip` na [página de releases](https://github.com/JoaoJorda/qgis-agent/releases) e use QGIS → Complementos → Instalar a partir de ZIP. Não use o "Download ZIP" do GitHub: a pasta sai como `qgis-agent-main` e o QGIS não consegue importar o plugin.
 No painel, ⚙: API key da Anthropic (ou variável `ANTHROPIC_API_KEY`), modelo, **pastas de dados** (onde ficam voos, MDEs, shapes) e pasta de saídas.
 A hidrologia precisa do GRASS: no Windows ele já vem no instalador oficial e no OSGeo4W.
 
@@ -40,3 +40,6 @@ exec(open('C:/caminho/qgis_agent/tests/eval_pedidos.py', encoding='utf-8').read(
 - `agent/` — loop, chamada à API (retry e cache) e prompt
 - `tools/` — um módulo por área; `raster.py` tem os helpers de terreno, `compat.py` os enums QGIS 3/4
 - `tests/` — testes e avaliação
+
+## Licença
+GPL v2 ou posterior. Veja [LICENSE](LICENSE).
