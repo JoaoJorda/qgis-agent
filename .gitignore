@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+# Pacotes e saídas geradas
+*.zip
+agente_saidas/
+
+# Segredos e arquivos locais
+.env
+.vscode/
+.idea/

@@ -1,0 +1,11 @@
+[general]
+name=QGIS Agent
+qgisMinimumVersion=3.28
+description=Agente de IA para operar o QGIS por linguagem natural (terreno, hidrologia e terraceamento)
+about=Painel de chat dentro do QGIS. Voce pede, o agente chama ferramentas (camadas, Processing, PyQGIS) e executa. Roda 100% no seu computador; so a chamada ao LLM sai pela internet.
+version=0.4.0
+author=Joao Jordao
+email=seu@email.com
+repository=https://github.com/JoaoJorda
+tracker=https://github.com/JoaoJorda
+experimental=True
